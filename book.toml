@@ -9,6 +9,7 @@ description = "Hands-on software-defined radio tutorials using GNU Radio, RTL-SD
 mathjax-support = true
 default-theme = "light"
 preferred-dark-theme = "navy"
+git-repository-url = "https://github.com/esmaeelE/learnSDR-mdbook"
 git-repository-icon = "fab-github"
 site-url = "/learnSDR/"
 additional-css = ["theme/custom.css"]

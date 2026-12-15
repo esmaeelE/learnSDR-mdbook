@@ -8,7 +8,7 @@
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson08a.md">lesson08a</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
   <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">60 min</span></div>
-  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=eyZUqw49Plw">YouTube</a></span></div>
 </div>
 <div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">pluto</span> <span class="badge badge-topic">rtl-sdr</span> <span class="badge badge-topic">tone</span> <span class="badge badge-topic">transmit-receive</span> <span class="badge badge-topic">frequency-offset</span></div>
 <!-- lesson-meta:end -->
@@ -96,7 +96,7 @@ Note: *Depending on your hardware, you may find that displaying all the plots ca
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson09a_CW_tone_Pluto_to_RTL_SDR.grc`](flowgraphs/lesson09a_CW_tone_Pluto_to_RTL_SDR.grc)
+[`lesson09a_CW_tone_Pluto_to_RTL_SDR.grc`](https://github.com/esmaeelE/learnSDR-mdbook/blob/main/flowgraphs/lesson09a_CW_tone_Pluto_to_RTL_SDR.grc)
 
 [![lesson09a_CW_tone_Pluto_to_RTL_SDR flowgraph](figs/flow/lesson09a_CW_tone_Pluto_to_RTL_SDR.png)](figs/flow/lesson09a_CW_tone_Pluto_to_RTL_SDR.png)
 

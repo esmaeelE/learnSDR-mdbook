@@ -9,7 +9,7 @@
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson16.md">lesson16</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
   <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">60 min</span></div>
-  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=jJHnJtcKW0M">YouTube</a></span></div>
 </div>
 <div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">fll</span> <span class="badge badge-topic">frequency-recovery</span> <span class="badge badge-topic">pll</span> <span class="badge badge-topic">simulation</span></div>
 <!-- lesson-meta:end -->
@@ -48,7 +48,7 @@ The loop bandwidth is in radians per *sample*. The FLL runs at the full sample r
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson17_FLL.grc`](flowgraphs/lesson17_FLL.grc)
+[`lesson17_FLL.grc`](https://github.com/esmaeelE/learnSDR-mdbook/blob/main/flowgraphs/lesson17_FLL.grc)
 
 [![lesson17_FLL flowgraph](figs/flow/lesson17_FLL.png)](figs/flow/lesson17_FLL.png)
 

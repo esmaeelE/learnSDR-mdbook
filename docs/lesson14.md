@@ -9,7 +9,7 @@
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson13.md">lesson13</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
   <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">60 min</span></div>
-  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=JpDVCwJWnHs">YouTube</a></span></div>
 </div>
 <div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">pulse-shaping</span> <span class="badge badge-topic">nyquist</span> <span class="badge badge-topic">isi</span> <span class="badge badge-topic">rrc</span> <span class="badge badge-topic">simulation</span></div>
 <!-- lesson-meta:end -->

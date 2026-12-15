@@ -9,7 +9,7 @@
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson01.md">lesson01</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
   <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">45 min</span></div>
-  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=bV4oJTPlAeQ">YouTube</a></span></div>
 </div>
 <div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">signal-generator</span> <span class="badge badge-topic">sine-wave</span> <span class="badge badge-topic">rtl-sdr</span> <span class="badge badge-topic">frequency-tuning</span></div>
 <!-- lesson-meta:end -->
@@ -93,14 +93,14 @@ The real signal reaches its maximum before the imaginary signal in the Time Sink
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson02b_RTL_SDR_signal_generator.grc`](flowgraphs/lesson02b_RTL_SDR_signal_generator.grc)
+[`lesson02b_RTL_SDR_signal_generator.grc`](https://github.com/esmaeelE/learnSDR-mdbook/blob/main/flowgraphs/lesson02b_RTL_SDR_signal_generator.grc)
 
 [![lesson02b_RTL_SDR_signal_generator flowgraph](figs/flow/lesson02b_RTL_SDR_signal_generator.png)](figs/flow/lesson02b_RTL_SDR_signal_generator.png)
 
 Other flowgraphs for this lesson:
 
-- [`lesson02a_signal_generator.grc`](flowgraphs/lesson02a_signal_generator.grc)
-- [`lesson02b_RTL_SDR_25MHz.grc`](flowgraphs/lesson02b_RTL_SDR_25MHz.grc) *(rtl-sdr)*
+- [`lesson02a_signal_generator.grc`](https://github.com/esmaeelE/learnSDR-mdbook/blob/main/flowgraphs/lesson02a_signal_generator.grc)
+- [`lesson02b_RTL_SDR_25MHz.grc`](https://github.com/esmaeelE/learnSDR-mdbook/blob/main/flowgraphs/lesson02b_RTL_SDR_25MHz.grc) *(rtl-sdr)*
 
 <!-- flowgraphs:end -->
 

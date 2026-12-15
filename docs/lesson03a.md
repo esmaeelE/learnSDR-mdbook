@@ -9,7 +9,7 @@
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson02.md">lesson02</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
   <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">45 min</span></div>
-  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=2BhuW1stMYo">YouTube</a></span></div>
 </div>
 <div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">complex-numbers</span> <span class="badge badge-topic">iq</span> <span class="badge badge-topic">phasors</span> <span class="badge badge-topic">simulation</span></div>
 <!-- lesson-meta:end -->
@@ -165,7 +165,7 @@ The period of the wave is 1 ms, so the frequency is 1 kHz.
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson03a_complexPlots.grc`](flowgraphs/lesson03a_complexPlots.grc)
+[`lesson03a_complexPlots.grc`](https://github.com/esmaeelE/learnSDR-mdbook/blob/main/flowgraphs/lesson03a_complexPlots.grc)
 
 [![lesson03a_complexPlots flowgraph](figs/flow/lesson03a_complexPlots.png)](figs/flow/lesson03a_complexPlots.png)
 

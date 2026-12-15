@@ -9,7 +9,7 @@
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson06.md">lesson06</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
   <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">45 min</span></div>
-  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=lHkcjLzc208">YouTube</a></span></div>
 </div>
 <div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">fft</span> <span class="badge badge-topic">spectrum</span> <span class="badge badge-topic">windowing</span> <span class="badge badge-topic">frequency-resolution</span> <span class="badge badge-topic">simulation</span></div>
 <!-- lesson-meta:end -->
@@ -147,7 +147,7 @@ A common problem with discrete transforms is handling sinusoidal signals that "d
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson07a_FrequencySpectrum.grc`](flowgraphs/lesson07a_FrequencySpectrum.grc)
+[`lesson07a_FrequencySpectrum.grc`](https://github.com/esmaeelE/learnSDR-mdbook/blob/main/flowgraphs/lesson07a_FrequencySpectrum.grc)
 
 [![lesson07a_FrequencySpectrum flowgraph](figs/flow/lesson07a_FrequencySpectrum.png)](figs/flow/lesson07a_FrequencySpectrum.png)
 
@@ -155,7 +155,7 @@ A common problem with discrete transforms is handling sinusoidal signals that "d
 
 Other flowgraphs for this lesson:
 
-- [`lesson07a_FrequencySpectrum_FFT_Window.grc`](flowgraphs/lesson07a_FrequencySpectrum_FFT_Window.grc)
+- [`lesson07a_FrequencySpectrum_FFT_Window.grc`](https://github.com/esmaeelE/learnSDR-mdbook/blob/main/flowgraphs/lesson07a_FrequencySpectrum_FFT_Window.grc)
 
 <!-- flowgraphs:end -->
 

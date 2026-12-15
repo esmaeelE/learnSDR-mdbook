@@ -9,7 +9,7 @@
   <div class="meta-item"><span class="meta-label">Prereqs</span><span class="meta-value"><a href="lesson18.md">lesson18</a></span></div>
   <div class="meta-item"><span class="meta-label">Tested GR</span><span class="meta-value">3.10</span></div>
   <div class="meta-item"><span class="meta-label">Time</span><span class="meta-value">75 min</span></div>
-  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="videos.md">Videos page</a></span></div>
+  <div class="meta-item"><span class="meta-label">Video</span><span class="meta-value"><a href="https://www.youtube.com/watch?v=iUA4dRZww90">YouTube</a></span></div>
 </div>
 <div class="lesson-topics"><strong>Topics:</strong> <span class="badge badge-topic">costas-loop</span> <span class="badge badge-topic">carrier-recovery</span> <span class="badge badge-topic">qpsk</span> <span class="badge badge-topic">synchronization</span></div>
 <!-- lesson-meta:end -->
@@ -49,7 +49,7 @@ To manage this correction, the Costas loop needs to know the constellation of va
 <!-- flowgraphs:begin -->
 ## Flowgraphs
 
-[`lesson19b_CostasLoop.grc`](flowgraphs/lesson19b_CostasLoop.grc)
+[`lesson19b_CostasLoop.grc`](https://github.com/esmaeelE/learnSDR-mdbook/blob/main/flowgraphs/lesson19b_CostasLoop.grc)
 
 [![lesson19b_CostasLoop flowgraph](figs/flow/lesson19b_CostasLoop.png)](figs/flow/lesson19b_CostasLoop.png)
 
@@ -57,7 +57,7 @@ To manage this correction, the Costas loop needs to know the constellation of va
 
 Other flowgraphs for this lesson:
 
-- [`lesson19a_SymbolSync_hand_tune.grc`](flowgraphs/lesson19a_SymbolSync_hand_tune.grc)
+- [`lesson19a_SymbolSync_hand_tune.grc`](https://github.com/esmaeelE/learnSDR-mdbook/blob/main/flowgraphs/lesson19a_SymbolSync_hand_tune.grc)
 
 <!-- flowgraphs:end -->
 
